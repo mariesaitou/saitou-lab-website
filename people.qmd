@@ -150,8 +150,8 @@ Structural variants, regulatory evolution, dosage compensation, and eQTLs after 
 ::: {.representative-work}
 **Representative publications**
 
-[Large-scale eQTL analyses in Atlantic salmon reveal persistent dosage compensation 100 million years after genome duplication](https://doi.org/10.64898/2025.12.15.694296)  
-*bioRxiv* · 2025 · Preprint
+[Evolution of trans-regulatory architecture and gene expression dosage compensation after genome duplication](https://doi.org/10.1126/sciadv.aee6574)  
+*Science Advances* · 2026
 
 [Ancient persistence and recurrent emergence of structural variants across divergent Atlantic salmon lineages](https://doi.org/10.64898/2026.05.25.727466)  
 *bioRxiv* · 2026 · Preprint

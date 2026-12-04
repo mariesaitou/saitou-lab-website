@@ -77,6 +77,19 @@ load_publications <- function(
   if (length(superseded) && any(superseded)) {
     publications <- publications[-preprints[superseded], , drop = FALSE]
   }
+  # Explicitly replace the earlier dosage-compensation preprint with its
+  # published Science Advances article, whose title and author list changed.
+  published_preprint_replacements <- list(
+    "10.64898/2025.12.15.694296" = "10.1126/sciadv.aee6574"
+  )
+  replacement_preprints <- names(published_preprint_replacements)
+  replacement_articles <- unname(unlist(published_preprint_replacements))
+  publication_dois <- normalize_doi(publications$doi)
+  remove_replaced <- any(publication_dois %in% replacement_preprints) &&
+    any(publication_dois %in% replacement_articles)
+  if (remove_replaced) {
+    publications <- publications[!publication_dois %in% replacement_preprints, , drop = FALSE]
+  }
   priority <- suppressWarnings(as.numeric(publications$display_priority))
   priority[is.na(priority)] <- 0
   publications <- publications[order(priority, publications$year, decreasing = TRUE, na.last = TRUE), ]
