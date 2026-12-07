@@ -143,7 +143,7 @@ Rahad is an MSc student in the European Joint Master’s in Animal Biodiversity 
 
 Structural variants, regulatory evolution, dosage compensation, and eQTLs after whole-genome duplication in Atlantic salmon. Subsequently appointed at Lund University.
 
-**Co-supervision:** Nicola J. Barson and Simen R. Sandve
+**Co-supervision:** Nicola J. Barson (NMBU) and Simen R. Sandve (NMBU)
 
 **Thesis:** [*Structural variants and whole genome duplication in Atlantic salmon evolution*](assets/documents/theses/celian-diblasi-phd-thesis-2026.pdf)
 
@@ -174,7 +174,7 @@ Structural variants, regulatory evolution, dosage compensation, and eQTLs after 
 
 The genomic basis of pathogen response, virus resistance, and immune-gene evolution in Atlantic salmon. Subsequently appointed as a postdoctoral researcher at the Roslin Institute, University of Edinburgh.
 
-**Co-supervision:** Sigbjørn Lien and Simen R. Sandve
+**Co-supervision:** Sigbjørn Lien (NMBU) and Simen R. Sandve (NMBU)
 
 **Thesis:** [*Genomic Basis of Pathogen Response and Immune Gene Evolution in Atlantic Salmon*](assets/documents/theses/domniki-manousi-phd-thesis-2025.pdf)
 
@@ -230,7 +230,7 @@ Graph-genotyped structural variants and regulatory haplotypes associated with ge
 
 Genetic and epigenetic tools for conservation monitoring of European lobster. Subsequently appointed as a PhD candidate at the University of Oslo.
 
-**Co-supervision:** Louise Chavarie
+**Co-supervision:** Louise Chavarie (NMBU)
 
 **Thesis:** [*Evaluating genetic tools to inform conservation efforts for the nationally red-listed European lobster*](assets/documents/theses/erik-sandertun-roed-msc-thesis-2024.pdf)
 
@@ -257,7 +257,7 @@ Genetic and epigenetic tools for conservation monitoring of European lobster. Su
 
 Functional genomics of regulatory evolution and vertebrate circadian-rhythm genes. Subsequently appointed Assistant Professor at Kongju National University, South Korea.
 
-**Co-supervision:** Guro K. Sandvik
+**Co-supervision:** Guro K. Sandvik (NMBU)
 
 ::: {.representative-work}
 **Representative publication**
@@ -282,7 +282,7 @@ Functional genomics of regulatory evolution and vertebrate circadian-rhythm gene
 
 Metatranscriptomic analysis of host RNA-seq data to characterize microbial dynamics before disease onset in Atlantic salmon aquaculture.
 
-**Co-supervision:** Arturo Vera Ponce De Leon
+**Co-supervision:** Arturo Vera Ponce De Leon (NMBU)
 
 ::: {.representative-work}
 **Representative publication**
@@ -307,7 +307,7 @@ Metatranscriptomic analysis of host RNA-seq data to characterize microbial dynam
 
 Parallel selection in domesticated Atlantic salmon from divergent founder populations, with emphasis on whole-genome-duplication-derived regions.
 
-**Co-supervision:** Nicola J. Barson
+**Co-supervision:** Nicola J. Barson (NMBU)
 
 **Report:** [*Identification of selection sweeps following recent domestication: parallel evolution in farmed Atlantic salmon strains from two geographical origins*](assets/documents/reports/pauline-buso-masters-internship-report-2023.pdf)
 

@@ -9,13 +9,19 @@ body { color:var(--charcoal); background:var(--paper); }
 h1,h2,h3 { color:var(--ink); }
 h2 { margin-top:2.6rem; padding-bottom:.45rem; border-bottom:3px solid var(--mist); }
 a { color:var(--deep); } a:hover { color:var(--blue); }
-.hero { margin-top:-1px; color:white; background:linear-gradient(105deg,var(--home-dark,#002b40),var(--home-blue,#3f83a6)); }
+.hero { margin-top:-1px; color:white; background:linear-gradient(105deg,var(--home-dark,#002b40) 0%,var(--home-blue,#3f83a6) 48%,#fff 100%); }
 .hero-inner { max-width:1080px; margin:0 auto; padding:1.6rem 2rem 1.7rem; }
 .hero h1 { color:white; font-size:clamp(2rem,4vw,3.2rem); letter-spacing:-.025em; margin:.2rem 0 .7rem; }
 .hero p { max-width:1000px; margin-bottom:0; color:#fff; font-size:1rem; line-height:1.45; }
+.hero a { color:#fff; }
 .hero-title { display:flex; align-items:center; gap:1rem; }
 .hero-title p { margin:0; }
+.hero-title > section { display:flex; flex:1; align-items:center; gap:1rem; }
+.hero-title > section h1 { flex:1; }
+.hero-title > section > p { margin-left:auto; }
 .hero-logo { display:block; width:4rem; height:4rem; object-fit:cover; border-radius:.35rem; }
+.nmbu-header-logo { display:flex; align-items:center; }
+.nmbu-header-logo img { display:block; width:clamp(5.5rem,8vw,7rem); height:auto; }
 .eyebrow { color:var(--mist); font-size:.84rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
 .home-content { max-width:1080px; margin:0 auto; padding:1rem 2rem 4rem; }
 .btn { border-radius:999px; padding:.7rem 1.15rem; font-weight:650; margin:.5rem .35rem .2rem 0; }
@@ -140,6 +146,9 @@ a { color:var(--deep); } a:hover { color:var(--blue); }
   .hero-inner { padding:1.35rem 1.25rem 1.45rem; } .home-content { padding-inline:1.1rem; }
   .hero-title { gap:.7rem; }
   .hero-logo { width:3rem; height:3rem; }
+  .hero-title > section { flex-wrap:wrap; }
+  .hero-title > section h1 { flex-basis:100%; }
+  .nmbu-header-logo img { width:5rem; }
   .news-item { grid-template-columns:1fr; gap:.35rem; }
   .news-row { grid-template-columns:1fr; gap:.65rem; }
   .person-photo,.person-photo-placeholder { width:6.5rem; margin-left:1rem; }

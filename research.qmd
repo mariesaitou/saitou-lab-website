@@ -6,6 +6,10 @@ We study how genomes and biological systems evolve, how genomic variation
 shapes regulation and traits, and how genomics can inform conservation and
 breeding.
 
+Our Atlantic salmon structural-variation research is supported by the Research
+Council of Norway's FRIPRO Young Talent programme through the
+[SalmoSV project](https://www.nmbu.no/en/research/projects/salmosv).
+
 ::: {.research-card}
 ## 1. Tracing the evolution of genome structure
 

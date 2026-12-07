@@ -15,9 +15,11 @@ Evolutionary · Population · Functional Genomics
 ![](assets/images/brand/Desktoplogo.png){.hero-logo alt="Saitou Lab logo"}
 
 # Marie Saitou Lab
+
+<a class="nmbu-header-logo" href="https://www.nmbu.no/en" aria-label="NMBU"><img src="assets/images/brand/nmbu-green.png" alt="NMBU logo" /></a>
 :::
 
-**Faculty of Biosciences · Norwegian University of Life Sciences (NMBU)**
+**[Section of Genome Biology](https://www.nmbu.no/en/research/groups/genome-biology) · Faculty of Biosciences**
 :::
 :::
 

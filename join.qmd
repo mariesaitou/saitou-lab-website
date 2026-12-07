@@ -6,6 +6,8 @@ page-layout: full
 ::: {.page-intro}
 We welcome motivated students, postdoctoral researchers, and visiting researchers.
 
+Our group is part of the [Genome Biology section](https://www.nmbu.no/en/research/groups/genome-biology), Department of Animal and Aquacultural Sciences, Faculty of Biosciences, Norwegian University of Life Sciences (NMBU).
+
 If you are interested in joining the group, please contact Marie at [marie.saitou@nmbu.no](mailto:marie.saitou@nmbu.no). Please include:
 
 1. **Why are you interested in our lab? What do you want to learn?**
@@ -71,10 +73,10 @@ For those interested in conducting research in **Japan**, the Japan Society for 
 
 ## Where we are
 
-Saitou Lab is based at the Faculty of Biosciences, Norwegian University of Life Sciences, in Ås, approximately 30 km south of Oslo.
+The lab is in Ås, approximately 30 km south of Oslo.
 
 **Room HU138** — ground floor, near the stairs
 
 <div class="map-frame">
-<iframe title="Map showing CIGENE at NMBU in Ås" src="https://www.google.com/maps?q=Oluf+Thesens+vei+6,+1433+Ås,+Norway&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<iframe title="Map showing the NMBU office location in Ås" src="https://www.google.com/maps?q=Oluf+Thesens+vei+6,+1433+Ås,+Norway&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </div>
